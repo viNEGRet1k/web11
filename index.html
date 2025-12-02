@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<title>Neon Blocks — New Version</title>
+<style>
+    body {
+        background: #0a0a0f;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        padding: 40px;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        justify-content: center;
+    }
+
+    .block {
+        width: 240px;
+        height: 140px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-size: 22px;
+        font-weight: bold;
+        border-radius: 12px;
+        border: 3px solid;
+        box-shadow: 0 0 15px currentColor;
+    }
+
+    /* Кольорові блоки */
+    .blue   { color: #3fa9f5; border-color: #3fa9f5; }
+    .pink   { color: #ff4fd8; border-color: #ff4fd8; }
+    .green  { color: #2cff9b; border-color: #2cff9b; }
+    .yellow { color: #ffe55c; border-color: #ffe55c; }
+    .orange { color: #ff9c3d; border-color: #ff9c3d; }
+    .purple { color: #a36bff; border-color: #a36bff; }
+
+    /* Вкладені блоки */
+    .outer {
+        padding: 20px;
+        border: 3px solid #00eaff;
+        box-shadow: 0 0 15px #00eaff;
+        border-radius: 12px;
+        width: 300px;
+        background: rgba(255,255,255,0.02);
+    }
+
+    .inner {
+        margin-top: 15px;
+        padding: 15px;
+        border-radius: 10px;
+        border: 3px dashed #00eaff;
+        text-align: center;
+        font-size: 18px;
+        color: #00eaff;
+    }
+</style>
+</head>
+<body>
+
+<h1>Неонові блоки (оновлена версія)</h1>
+<p>Приклади у стилі, схожому на твій, але створені у власному дизайні.</p>
+
+<div class="container">
+    <div class="block blue">Блок 1</div>
+    <div class="block pink">Блок 2</div>
+    <div class="block green">Блок 3</div>
+    <div class="block yellow">Блок 4</div>
+    <div class="block orange">Блок 5</div>
+    <div class="block purple">Блок 6</div>
+</div>
+
+<h2>Вкладені блоки</h2>
+
+<div class="outer">
+    Зовнішній блок
+    <div class="inner">Внутрішній блок</div>
+</div>
+
+<div class="outer" style="margin-top: 25px; border-color:#ff4fd8; box-shadow:0 0 15px #ff4fd8;">
+    Неоновий рожевий контейнер
+    <div class="inner" style="border-color:#ff4fd8; color:#ff4fd8;">Вкладений рожевий блок</div>
+</div>
+
+</body>
+</html>
